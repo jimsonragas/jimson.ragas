@@ -83,6 +83,34 @@ body.light-mode section p,body.light-mode section li,body.light-mode section lab
 body.light-mode .nav-cta:hover,body.light-mode .theme-toggle:hover{filter:brightness(.96)}
 
 @media(max-width:800px){.nav-inner{gap:8px}.theme-toggle{padding:8px 9px;font-size:.62rem}.nav-cta{display:none}}
+
+/* Mobile-only hero layout refinements — desktop styles intentionally untouched */
+@media(max-width:800px){
+ .hero{display:block;min-height:100svh;padding:112px 0 0;overflow:hidden}
+ .hero-grid{display:flex;flex-direction:column;align-items:stretch;gap:0;width:calc(100% - 32px)}
+ .hero-grid>.reveal:first-child{position:relative;z-index:5}
+ .hero h1{font-size:clamp(3.25rem,13vw,5rem);line-height:.9;max-width:100%;overflow-wrap:normal}
+ .hero-copy{max-width:100%;font-size:.9rem;line-height:1.65}
+ .actions{margin-top:22px;gap:9px}
+ .actions .btn{font-size:.65rem;padding:12px 14px}
+ .hero-art{width:100%;min-height:clamp(270px,75vw,390px);margin-top:8px;z-index:3}
+ .voyage-ship{width:min(100%,560px);height:clamp(260px,75vw,420px);bottom:0}
+ .hero-ocean{height:22%;min-height:105px}
+ body:not(.light-mode) .hero:before,body.light-mode .hero:before{inset:0 0 22% 0;background-size:auto 100%;background-position:center bottom}
+ .scroll-bottom{bottom:14px;font-size:.56rem;letter-spacing:.1em}
+}
+@media(max-width:480px){
+ .hero{padding-top:94px}
+ .hero-grid{width:calc(100% - 32px)}
+ .hero h1{font-size:clamp(3rem,12.5vw,4.25rem);margin:18px 0}
+ .hero-copy{font-size:.84rem;line-height:1.55}
+ .actions{display:flex;flex-direction:column;align-items:flex-start}
+ .actions .btn{max-width:100%}
+ .hero-art{min-height:clamp(245px,72vw,330px);margin-top:4px}
+ .voyage-ship{width:100%;height:clamp(240px,72vw,330px)}
+ .hero-ocean{height:20%;min-height:95px}
+ .scroll-bottom{bottom:12px}
+}
 </style>
 </head>
 <body><div class="intro-screen" id="intro"><div><div class="intro-mark">☠ JR ☠</div><div class="eyebrow">A new voyage begins</div><h2>Welcome to<br><em>the New World</em></h2><p>Jimson Ragas · Grand Line Portfolio</p><button class="intro-enter" id="enter-voyage">Enter the voyage ↗</button></div></div><canvas id="sea-canvas" aria-hidden="true"></canvas><div class="haki-cursor" id="haki-cursor" aria-hidden="true"></div><div class="progress-line" id="progress"></div>
