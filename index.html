@@ -194,9 +194,9 @@ body.light-mode .case-study{background:#f8fcff;border-color:#b6cfe3;box-shadow:0
 
 .contact-actions{display:flex;gap:12px;flex-wrap:wrap}.portfolio-contact-form{display:none;width:100%;margin-top:20px;padding:24px;border:1px solid var(--line);background:rgba(3,12,22,.25);gap:14px}.portfolio-contact-form.open{display:grid}.portfolio-contact-form label{display:grid;gap:7px;color:var(--gold);font-size:.78rem;text-transform:uppercase;letter-spacing:.08em}.portfolio-contact-form input,.portfolio-contact-form textarea{width:100%;padding:12px;background:rgba(255,255,255,.06);border:1px solid var(--line);color:inherit;font:inherit;resize:vertical}.portfolio-contact-form input:focus,.portfolio-contact-form textarea:focus{outline:2px solid var(--gold);outline-offset:2px}.form-note{font-size:.75rem;color:var(--muted);margin:0}body.light-mode .portfolio-contact-form{background:#f4f8fc}body.light-mode .portfolio-contact-form input,body.light-mode .portfolio-contact-form textarea{background:white;color:#14283b;border-color:#b6cfe3}
 
-/* Vintage parchment frames the Wanted poster; profile photo fills its portrait */
-.wanted{background-image:url('vintage.png');background-size:cover;background-position:center;background-repeat:no-repeat;}
-.portrait{background-image:url('profile.png');background-size:cover;background-position:center 35%;background-repeat:no-repeat;}
+/* Larger Wanted poster with ID-style head-and-shoulders portrait crop */
+.wanted{background-image:url('vintage.png');background-size:cover;background-position:center;background-repeat:no-repeat;width:min(100%,500px);max-width:500px;padding:32px;margin:8px auto;}
+.portrait{height:370px;background-image:url('profile.png');background-size:155% auto;background-position:center 24%;background-repeat:no-repeat;}
 </style>
 </head>
 <body><div class="intro-screen" id="intro"><div><div class="intro-mark">☠ JR ☠</div><div class="eyebrow">A new voyage begins</div><h2>Welcome to<br><em>the New World</em></h2><p>Jimson Ragas · Grand Line Portfolio</p><button class="intro-enter" id="enter-voyage">Enter the voyage ↗</button></div></div><canvas id="sea-canvas" aria-hidden="true"></canvas><div class="haki-cursor" id="haki-cursor" aria-hidden="true"></div><div class="progress-line" id="progress"></div>
