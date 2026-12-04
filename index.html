@@ -34,6 +34,9 @@ body.light-mode{--ink:#07111e;--deep:#0b1c2d;--paper:#f2e6c9;--gold:#e7b75b;--re
 body.light-mode:before{z-index:-2;background:radial-gradient(ellipse at 80% 15%,rgba(20,76,105,.25),transparent 38%),radial-gradient(ellipse at 10% 80%,rgba(171,104,39,.09),transparent 35%)}
 body.light-mode:after{content:none}
 body.light-mode .hero{background:linear-gradient(180deg,#78a5e4 0%,#a9cdf5 63%,#7fc7ed 100%);color:#18314c}
+body:not(.light-mode) .hero:before{content:"";position:absolute;inset:0;z-index:0;pointer-events:none;background-image:url("https://raw.githubusercontent.com/jimsonragas/jimson.ragas/main/night%20mode.png");background-repeat:no-repeat;background-size:cover;background-position:center center;opacity:1}
+body:not(.light-mode) .hero-grid,body:not(.light-mode) .scroll-bottom{position:relative;z-index:4}
+body:not(.light-mode) .hero-ocean{z-index:2}
 body.light-mode .hero:before{content:"";position:absolute;inset:0 0 25% 0;z-index:1;pointer-events:none;background-image:url("https://raw.githubusercontent.com/jimsonragas/jimson.ragas/main/clouds-transparent.png");background-repeat:no-repeat;background-size:100% 100%;background-position:center top;opacity:1}
 body.light-mode .hero:after{content:none}
 body.light-mode .hero-grid,body.light-mode .scroll-bottom{z-index:4}
