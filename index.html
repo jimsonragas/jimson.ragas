@@ -120,6 +120,9 @@ body.light-mode .nav-cta:hover,body.light-mode .theme-toggle:hover{filter:bright
 
 /* Force day-mode mobile accent to exact night-mode gold */
 @media(max-width:800px){body.light-mode .hero h1 em{color:#e7b75b!important;-webkit-text-fill-color:#e7b75b!important}}
+
+/* Ensure day-mode accent is identical to night gold despite cascade conflicts */
+@media(max-width:800px){body.light-mode .hero h1 em,body.light-mode .hero h1 em[style],body.light-mode .hero h1 em:hover{color:var(--gold)!important;-webkit-text-fill-color:var(--gold)!important;filter:none!important}}
 </style>
 </head>
 <body><div class="intro-screen" id="intro"><div><div class="intro-mark">☠ JR ☠</div><div class="eyebrow">A new voyage begins</div><h2>Welcome to<br><em>the New World</em></h2><p>Jimson Ragas · Grand Line Portfolio</p><button class="intro-enter" id="enter-voyage">Enter the voyage ↗</button></div></div><canvas id="sea-canvas" aria-hidden="true"></canvas><div class="haki-cursor" id="haki-cursor" aria-hidden="true"></div><div class="progress-line" id="progress"></div>
